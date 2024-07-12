@@ -39,6 +39,8 @@ The primary methods in this class are as follows
     }
 ```
 
+**Notice:There are many functions/members that controls how the store work with the item. Please read the code of `Xypp\Store\AbstractStoreProvider`**
+
 Alternatively, you can use a simple create method
 
 ```php
