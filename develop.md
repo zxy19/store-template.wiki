@@ -10,7 +10,7 @@ This extension provides `Xypp\Store\AbstractStoreProvider` as an extension class
 
 The primary methods in this class are as follows
 
-``php
+```php
     public function expire(PurchaseHistory $item): bool
     {
         // Called when a purchased item is deleted or expires.
