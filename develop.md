@@ -11,7 +11,7 @@ This extension provides `Xypp\Store\AbstractStoreProvider` as an extension class
 The primary methods in this class are as follows
 
 ```php
-    public function expire(PurchaseHistory $item): bool
+    public function expire(PurchaseHistory $item,ExpireContext $context): bool
     {
         // Called when a purchased item is deleted or expires.
         // Performs cleanup related to purchased items here.
@@ -49,11 +49,11 @@ Alternatively, you can use a simple create method
             "fake-item-test",
             function (StoreItem $item, User $user, PurchaseHistory|null $old = null, PurchaseContext $context): array|bool|string {
 
-                return true; },, PurchaseHistory|null $old = null
-            }, function (PurchaseHistory|null $old = null)
+                return true;
+            },
             function (PurchaseHistory $item, User $user, string $data, UseContext $context): bool {
                 
-                return true; }
+                return true;
             }
         )
 ```
