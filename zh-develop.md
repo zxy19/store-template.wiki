@@ -11,7 +11,7 @@
 该类中的主要方法如下
 
 ```php
-    public function expire(PurchaseHistory $item): bool
+    public function expire(PurchaseHistory $item,ExpireContext $context): bool
     {
         // 当已购项删除或过期时被调用。
         // 在此处进行和已购项目相关的清理工作
